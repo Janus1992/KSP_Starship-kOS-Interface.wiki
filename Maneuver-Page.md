@@ -9,6 +9,9 @@
 
 If a suitable ship with "starship" in its name has been found less than 10km away, you can use auto-dock to dock with the target automatically.
 
+Example of auto-docking:
+![](https://imgur.com/cnqvAK4.jpg)
+![](https://imgur.com/y6jpPJL.jpg)
 
 
 * **Circularize at Pe/Ap**
