@@ -1,16 +1,16 @@
-## * **Launch to Parking Orbit**
+## **Launch to Parking Orbit**
 
 The default option launches you straight into a parking orbit with the inclination set on the settings page.
 
 ![](https://imgur.com/QIIxRrR.jpg)
 
-## * **Launch to Intercept Orbit**
+## **Launch to Intercept Orbit**
 
 If a ship is found orbiting close to the parking orbit altitude and has "starship" in its name, the option to launch into an intercept orbit is available. It will launch into the inclination of the target at a slightly lower orbital altitude, lagging slightly behind the target so you can hohmann transfer to the target fairly soon after the launch is complete.
 
 ![](https://imgur.com/lDZoM3o.jpg)
 
-## * **Launch to Coplanar Orbit**
+## **Launch to Coplanar Orbit**
 
 If you manually select a target, the option to launch into its coplanar orbit is offered. This works for any target, so also for asteroids and planets! Use this to launch straight into Minmus's inclination, as this will make a hohmann transfer very easy ánd it removes the need for a correction burn enroute.
 
