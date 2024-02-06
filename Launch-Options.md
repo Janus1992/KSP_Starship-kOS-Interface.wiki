@@ -27,7 +27,7 @@ If you manually select a target, the option to launch into its coplanar orbit is
 
 After confirming, a countdown will be started. At T-15s the arms move away and the launch sequence is started.
 
-Example of launching into an intercept orbit:
+_Example of launching into an intercept orbit:_
 
 ![](https://imgur.com/7Wb3EI3.jpg)
 
