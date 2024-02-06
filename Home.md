@@ -1,6 +1,6 @@
 Welcome to the KSP_Starship-kOS-Interface wiki!
 
-[/Infographic.png]
+[[/Infographic.png|ALT TEXT]]
 
 [Launch Options](https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Launch-Options)
 
