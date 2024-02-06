@@ -29,5 +29,5 @@ As the name says, this will automatically execute the burn for any maneuver node
 This will make a maneuver node that aligns the current plane to the targets plane, and it will perform the burn automatically.
 
 
-Example of aligning planes:
+_Example of aligning planes:_
 ![](https://imgur.com/F6p68XE.jpg)
