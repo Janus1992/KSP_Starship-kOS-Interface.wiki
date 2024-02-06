@@ -4,7 +4,7 @@
 
 The Interface can plan and perform an automatic de-orbit burn if the conditions are right. This works on Kerbin, Minmus, the Mun, and Duna (and possibly others as well). The process differs slightly depending on if you are landing on a planet with atmosphere or on a planet that has no atmosphere.
 
-When you press LAND a number of things are checked; for example, if you already have an impact position, that the cargo doors are closed and not too much cargo or fuel is on board (venting will be suggested and performed after confirmation), that your orbit altitude and inclination (<60 degr.) aren't too high, etc.
+When you press **LAND** a number of things are checked; for example, if you already have an impact position, that the cargo doors are closed and not too much cargo or fuel is on board (venting will be suggested and performed after confirmation), that your orbit altitude and inclination (<60 degr.) aren't too high, etc.
 
 If you satisfy all requirements the Interface will guide you through the process, which will look something like this:
 
@@ -33,15 +33,15 @@ If you wish to do so, or the parameters don't allow an automatic de-orbit burn p
 
 After that, you may press LAND for automating the re-entry and landing, or manually fly using the attitude-keeping page (in this case, automatic landing is armed, but the re-entry steering is up to you).
 
-Example of enabling automatic re-entry and landing after performing a manual de-orbit burn with the impact position close enough to the LZ:
+_Example of enabling automatic re-entry and landing after performing a manual de-orbit burn with the impact position close enough to the LZ:_
 
 ![](https://imgur.com/T260aC6.jpg)
 
-Example of enabling automatic re-entry and landing after performing a manual de-orbit burn with the impact position further away than the normal limits would allow, but can be overridden (it may not reach the LZ!):
+_Example of enabling automatic re-entry and landing after performing a manual de-orbit burn with the impact position further away than the normal limits would allow, but can be overridden (it may not reach the LZ!):_
 
 ![](https://imgur.com/nHb6QPg.jpg)
 
-Example of manual steering, with automatic landing armed (when passing below 10km):
+_Example of manual steering, with automatic landing armed (when passing below 10km):_
 
 ![](https://imgur.com/UV7y7Oe.jpg)
 
