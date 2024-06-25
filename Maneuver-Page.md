@@ -9,9 +9,7 @@
 
 If a suitable ship with "starship" in its name has been found less than 10km away, you can use auto-dock to dock with the target automatically.
 
-For details and guides:
-
-![]([Launch Options](https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Launch-Options))
+For details and guides:https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Docking
 
 _Example of auto-docking:_
 ![](https://imgur.com/cnqvAK4.jpg)
