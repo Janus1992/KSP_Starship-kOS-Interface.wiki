@@ -6,3 +6,5 @@ Welcome to the KSP_Starship-kOS-Interface wiki!
 [Maneuver Page](https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Maneuver-Page)
 
 [Automatic De-Orbit](https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Automatic-De%E2%80%90Orbit)
+
+[Docking](https://github.com/Janus1992/KSP_Starship-kOS-Interface/wiki/Docking)
