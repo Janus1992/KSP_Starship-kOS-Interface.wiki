@@ -1,7 +1,7 @@
 
 ## **Launch to Parking Orbit**
 
-The default option launches you straight into a parking orbit with the inclination set on the settings page.
+The default option launches you straight into a parking orbit with the inclination set on the settings page. You can't currently change the initial orbit altitude, but you can gradually raise your orbit after the launch is finished.
 
 ![](https://imgur.com/QIIxRrR.jpg)
 
